@@ -11,6 +11,7 @@ namespace IE3_P1.Data
 
         public DbSet<Student> Students { get; set; }
         public DbSet<Course> Courses { get; set; }
+        public DbSet<Subject> Subjects { get; set; }
     }
 
 }
