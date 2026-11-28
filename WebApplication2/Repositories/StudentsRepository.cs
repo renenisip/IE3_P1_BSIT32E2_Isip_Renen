@@ -46,28 +46,6 @@ namespace IE3_P1.Repositories
             };
         }
 
-        public async Task<CreateStudentResponse> CreateAsync(CreateStudentRequest dto)
-        {
-            var entity = new Student
-            {
-                Name = dto.Name,
-                Email = dto.Email,
-                Gender = dto.Gender,
-                CourseId = dto.CourseId
-            };
-
-            await _context.Students.AddAsync(entity);
-            await _context.SaveChangesAsync();
-
-            return new CreateStudentResponse
-            {
-                Id = entity.Id,
-                Name = entity.Name,
-                Email = entity.Email,
-                Gender = entity.Gender,
-                CourseId = entity.CourseId
-            };
-        }
 
         public async Task UpdateAsync(int id, UpdateStudentRequest dto)
         {

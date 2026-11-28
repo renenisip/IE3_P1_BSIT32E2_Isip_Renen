@@ -104,9 +104,9 @@
         // (Self-contained; the courses-only api.js is intentionally not loaded on this page.)
         // NOTE: a Student can only be created in Enrollment; this page never creates standalone students.
         // API base URLs — hardcoded; app must run on port 8000 (see launchSettings + instructions). NOT relative.
-        const ENROLLMENTS_API_BASE = 'http://localhost:8000/api/enrollments';
-        const SUBJECTS_API_BASE = 'http://localhost:8000/api/subjects';
-        const COURSES_API_BASE = 'http://localhost:8000/api/courses';
+        const ENROLLMENTS_API_BASE = 'https://localhost:8000/api/enrollments';
+        const SUBJECTS_API_BASE = 'https://localhost:8000/api/subjects';
+        const COURSES_API_BASE = 'https://localhost:8000/api/courses';
 
         /** Simple email validation (required + valid format). */
         const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
